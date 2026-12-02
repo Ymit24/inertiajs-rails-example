@@ -27,6 +27,16 @@ class TodoController < ApplicationController
     end
   end
 
+  def destroy
+    todo = Todo.find(params[:id])
+
+    if todo.destroy
+      redirect_to todo_index_url
+    else
+      redirect_to todo
+    end
+  end
+
   private
 
   def todo_params

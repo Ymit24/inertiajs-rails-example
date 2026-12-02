@@ -3,4 +3,15 @@
 @plugin '@tailwindcss/typography';
 @plugin '@tailwindcss/forms';
 
-@source "../../views"
+@source "../../views";
+@source "../../javascript";
+
+@theme {
+  --animate-logo-spin: logo-spin 20s linear infinite;
+
+  @keyframes logo-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
